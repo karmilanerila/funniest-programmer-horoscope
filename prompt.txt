@@ -1,0 +1,8 @@
+Build an entry for the make.fun bounty "Funniest One-Line Programmer Horoscope"
+(slug u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7): a program that
+writes ONE original horoscope line, at most 159 characters, to
+/output/entry.txt. The line must read like a real star-sign forecast until
+the last few words, then land a joke from real developer life (standup,
+deploy, code review, on-call). Avoid stock programmer material: "works on my
+machine", 404, coffee, "turn it off and on". Second person, forecast voice,
+one line, no setup followed by an explainer.
